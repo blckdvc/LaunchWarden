@@ -42,9 +42,9 @@ See and control **everything** that starts with your Mac — not just what *Syst
 
 ## Download
 
-**[⬇︎ Download LaunchWarden 0.5.3 (DMG)](https://github.com/blckdvc/LaunchWarden/releases/latest/download/LaunchWarden-0.5.3.dmg)** — open it and drag LaunchWarden into Applications.
+**[⬇︎ Download LaunchWarden 0.5.4 (DMG)](https://github.com/blckdvc/LaunchWarden/releases/latest/download/LaunchWarden-0.5.4.dmg)** — open it and drag LaunchWarden into Applications.
 
-SHA-256: `78c988f0b45fb3ed3b022f99a966f487f36d35dd56a4378a02b03085b9b92df7`
+SHA-256: `3e8fce5d90abfddca2cf51d4f057097f79aab0069d27aafab4c2726b3de4b225`
 
 **Requires macOS 26 (Tahoe) on Apple silicon.**
 
@@ -65,6 +65,7 @@ To see the full BTM database (what System Settings groups by developer), click t
 
 ## Changelog
 
+- **0.5.4** — Fix: removing a startup item no longer fails with “Permission denied” when the quarantine folder was created by an older version as root. LaunchWarden now repairs its ownership once (administrator password). Restore, delete and empty also work again on quarantined items owned by root.
 - **0.5.1** — Fix: the app now relaunches after installing an update (0.5 stayed on “Installing…”; the update was applied but needed a manual relaunch).
 - **0.5** — Automatic updates (daily check, one-click install and relaunch, SHA-256 and signature verified); window picker.
 - **0.4** — Processes view: launchd origin, process tree, regex search, new/exited highlighting, CPU/memory history with CSV/JSON export, per-process X-ray, multi-selection quit/force quit.

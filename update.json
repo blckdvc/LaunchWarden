@@ -1,7 +1,7 @@
 {
-  "version": "0.5.3",
-  "build": 10,
-  "url": "https://github.com/blckdvc/LaunchWarden/raw/main/dist/LaunchWarden-0.5.3.dmg",
-  "sha256": "c0af193ad1d8f7248b97cab04dec574866e280ee62c4920beee352db59598d4b",
-  "notes": "• Update feed and download links follow the repository's new name, LaunchWarden.\n• A demo mode (-demoData YES) shows invented startup items, processes and quarantine entries, for screenshots.\n• Includes the changes of 0.5.2, which was never published."
+  "version": "0.5.4",
+  "build": 11,
+  "url": "https://github.com/blckdvc/LaunchWarden/raw/main/dist/LaunchWarden-0.5.4.dmg",
+  "sha256": "3e8fce5d90abfddca2cf51d4f057097f79aab0069d27aafab4c2726b3de4b225",
+  "notes": "• Fix: removing a startup item no longer fails with “Permission denied” when the quarantine folder was created by an older version as root. LaunchWarden now repairs its ownership once (administrator password).\n• Restore, delete and empty also work again on quarantined items owned by root."
 }
