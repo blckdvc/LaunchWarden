@@ -76,6 +76,12 @@ To see the full BTM database (what System Settings groups by developer), click t
 
 From 0.5 on, LaunchWarden checks this repository once a day (`update.json`) and offers to install new versions in one click — *LaunchWarden › Check for Updates…*. Versions before 0.5 must be updated manually once.
 
+## Building and releasing
+
+The Xcode project is in this repository (macOS 26, Apple silicon, no third-party dependency).
+Releases are automated: bump `MARKETING_VERSION` and `CURRENT_PROJECT_VERSION` in the project, write `RELEASE_NOTES.md`, and merge into `main`.
+The *Release* workflow builds the app on a macOS runner, publishes the DMG (in `dist/` and as a GitHub Release) and updates `update.json`, which installed copies pick up through their automatic update.
+
 ## Support
 
 by **blckdvc** — free to use. If you feel like it, buy me a few tokens:
